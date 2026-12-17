@@ -9,4 +9,4 @@ Data scientist (machine learning), formerly at CERN on the CMS experiment. PhD i
 - **Statistical inference.** As Combine contact for the CMS SUSY group, reviewed the statistical models of 10+ analyses before publication (likelihood fits, systematic uncertainties, limit setting) with Combine, CMS's RooFit-based statistics tool, and wrote the group's documentation and tutorials
 - **Data pipelines.** Maintained the trigger's online-to-offline condition database software (MySQL, Python, Go) and automated it with GitLab CI/CD → [my commits to cms-cactus/l1t-o2o](https://gitlab.cern.ch/cms-cactus/ops/l1t-o2o/-/commits/master_p5_cc8?author=Hyejin%20Kwon)
 
-**Stack:** Python, C++, Go, SQL (MySQL), PyTorch, TensorFlow, XGBoost, scikit-learn, pandas, ROOT/RooFit, Combine, Docker, GitLab CI/CD
+**Stack:** Python, C++, Go, SQL (MySQL), PyTorch, TensorFlow, XGBoost, scikit-learn, pandas, ROOT/RooFit, Docker, GitLab CI/CD
